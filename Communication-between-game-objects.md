@@ -1,1 +1,1 @@
-adsfsdf
+http://answers.unity3d.com/questions/47826/best-way-to-send-variablesdata-to-other-scripts.html
