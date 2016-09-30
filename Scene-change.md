@@ -28,3 +28,6 @@ public class change : MonoBehaviour {
 ## Problem 2
 There will be some global information (points, progress etc), which we will want to save and be able to read/change from all the scenes.
 ## Solution 2
+We create A class with static variables where we store the global information. `public static bool info = true`.
+Then, in the Start-Method of this class, we call `DontDestroyOnLoad(this);`, which prevents the information from being deleted on scene-change.
+We can then access the data from every script using `GlobalStateManager.info`.
