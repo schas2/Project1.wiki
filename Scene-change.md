@@ -1,4 +1,3 @@
-# Scene Change in Unity
 ## Reference
 Path to Example -> Project1/Tests/MichelTestSceneChange/
 
