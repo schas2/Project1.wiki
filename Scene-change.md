@@ -7,8 +7,7 @@ In order to change between levels (rooms), we have to be able to change the scen
 ## Solution
 To enable a scene to be switched to, we need to add it in unity under File->Build Settings. Then it gets a number on its right. This number can be used to identify it to the method shown below.
 The real switch is done by this little code-snippet:
-`
-using UnityEngine;
+`using UnityEngine;
 using System.Collections;
 using UnityEngine.SceneManagement;
 
