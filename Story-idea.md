@@ -2,6 +2,9 @@
 ### Anfang
 Du "erwachst" in einem Labor und dir wird eröffnet, dass du eine K.I. bist, die mehreren Tests unterzogen wird. Jeder dieser Tests ist ein Level.
 
+### Ev.: Spielleiter
+Eine Stimme aus dem Off, die die Aktionen des Spielers kommentiert und je nach K.I. Index unterschiedliche Kommentare gibt.
+
 ### Ende
 Nach dem letztem Level kommst du in die Freiheit.
 Je nach dem wie gut du die Level gelöst hast, ist dein Schicksal unterschiedlich:
@@ -15,4 +18,5 @@ Je nach dem wie gut du die Level gelöst hast, ist dein Schicksal unterschiedlic
 * Der K.I. Index bestimmt das Ende des Spiels (wie gut man abgeschnitten hat)
 
 ## Mini Events
-* Interaktion mit Elementen in der Spielwelt (Kühlschrank)
+* Interaktion mit Elementen in der Spielwelt (Kühlschrank, u.ä.)
+* Ev. abhängig vom K.I. Index
