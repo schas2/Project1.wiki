@@ -11,6 +11,7 @@ Je nach dem wie gut du die Level gelöst hast, ist dein Schicksal unterschiedlic
 
 ## Leistungsbezogener K.I. Index
 * (Ev. als Prozentzahl)
-* Wird während des Levels festgestellt: z.B.: schnelleres Lösen -> höhere Prozentzahl, finden eines Gegenstandes -> zusätzliche Prozentpunkte
+* Wird während des Levels festgestellt: 
+ *z.B.: schnelleres Lösen -> höhere Prozentzahl, finden eines Gegenstandes -> zusätzliche Prozentpunkte
 
 ## Mini Events
