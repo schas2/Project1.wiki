@@ -16,6 +16,7 @@ Je nach dem wie gut du die Level gelöst hast, ist dein Schicksal unterschiedlic
 * (Ev. als Prozentzahl)
 * Wird während des Levels festgestellt: z.B.: schnelleres Lösen -> höhere Prozentzahl, finden eines Gegenstandes -> zusätzliche Prozentpunkte
 * Der K.I. Index bestimmt das Ende des Spiels (wie gut man abgeschnitten hat)
+* Berechnung: Level x -> 60%, Level x+1 -> 70% => neuer Index (60% + 70%) / 2 = 65%
 
 ## Mini Events
 * Interaktion mit Elementen in der Spielwelt (Kühlschrank, u.ä.)
