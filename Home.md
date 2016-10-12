@@ -1,4 +1,6 @@
 # Inhalt
+## Story
+[[Story idea|Story idea]]
 ## Tests
 [[Communication between game objects|Communication between game objects]]
 
