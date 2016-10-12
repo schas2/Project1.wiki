@@ -8,3 +8,9 @@ Je nach dem wie gut du die Level gelöst hast, ist dein Schicksal unterschiedlic
 * Schlechtes Abschneiden: Du wirst in die Datenbank der schlechten K.I. aufgenommen, als abschreckendes Beispiel für zukünftige Generationen.
 * Mittleres Abschneiden: Du hast die Level geschafft, wirst aber niemals produktiv eingesetzt.
 * Gutes Abschneiden: Du bist ein Held.
+
+## Leistungsbezogener K.I. Index
+* (Ev. als Prozentzahl)
+* Wird während des Levels festgestellt: z.B.: schnelleres Lösen -> höhere Prozentzahl, finden eines Gegenstandes -> zusätzliche Prozentpunkte
+
+## Mini Events
