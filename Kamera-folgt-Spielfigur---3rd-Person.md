@@ -7,7 +7,8 @@ Kamera per Drag-n-Drop auf das Player-Objekt ziehen -> Kamera wird zum "Kind"-Ob
 Die Kamera bewegt sich nun relativ zum "Parent"-Objekt und führt im Spiel die gleichen Transformationen aus d.h. sie bewegt sich mit dem Spieler.
 ### Schwieriger Weg
 Wenn man nicht will, dass die Kamera jede Bewegung des Spielers mitmacht (z.B. eines Balles).
-` public class CameraController : MonoBehaviour
+`
+ public class CameraController : MonoBehaviour
   {
     public GameObject player;
 
@@ -22,4 +23,5 @@ Wenn man nicht will, dass die Kamera jede Bewegung des Spielers mitmacht (z.B. e
     {
         transform.position = player.transform.position + offset;
     }
- }`
+ }
+`
