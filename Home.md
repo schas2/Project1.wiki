@@ -12,4 +12,4 @@
 
 [[Scene change|Scene change]]
 
-[[Kamera folgt Spielfigur 3rd Person|Kamera folgt Spielfigur 3rd Person]]
+[[Kamera folgt Spielfigur - 3rd Person|Kamera folgt Spielfigur - 3rd Person]]
