@@ -10,6 +10,14 @@ Mittelgutes Ende weggelassen (11.01.2017)
 Unterteilt nach Räumen
 Automaten, Verschiedene Figuren
 # Probleme und Lösung
+1. wiki artikel einfügen/umschreiben
+2. Elemente für Boden/Wand, mit was macht man was?
+3. Script-Beispiele in Code integrieren
+4. Animation
+5. Rigidbody, Collider, Physikalische Grössen, Raytracing
+6. Nicht wie Java (andere Art zu Programmieren)
+7. Problem mit heruntergeladenen Meshes
+8. Teure, veraltete oder unzureichende 3D-Objekte im Store
 Thematisch getrennt
 
 
