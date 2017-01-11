@@ -1,5 +1,7 @@
 # Einleitung
+<?>
 # Vision
+<>
 aus projektbeschrieb
 # Änderungen an der Vision
 Entscheidung, Grund, **wann**, Lösung
@@ -8,7 +10,13 @@ auf Entscheidung durch Dialog (gewählte Antworten) bewusst verzichtet, dafür L
 Modularität/Erweiterbarkeit gut umgesetzt *Schulterklopfen Michel
 Mittelgutes Ende weggelassen (11.01.2017)
 Unterteilt nach Räumen
-Automaten, Verschiedene Figuren
+Automaten (Keine richtigen States)
+Verschiedene Figuren
+
+# Globale Designs
+1. Unity, Animationen
+2. Räume, States
+
 # Probleme und Lösung
 1. wiki artikel einfügen/umschreiben
 2. Elemente für Boden/Wand, mit was macht man was?
@@ -22,5 +30,8 @@ Automaten, Verschiedene Figuren
 10. Nav-mesh-agent (baking)
 11. Gegenstand in Wand
 12. Sehr komplexe Objekte oder sehr einfache
+
+# Conclusion
+<?>
 
 Thematisch getrennt
