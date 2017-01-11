@@ -21,9 +21,6 @@ Automaten, Verschiedene Figuren
 9. Umständliche Oberfläche (Unity-Id)
 10. Nav-mesh-agent (baking)
 11. Gegenstand in Wand
+12. Sehr komplexe Objekte oder sehr einfache
 
 Thematisch getrennt
-
-
-
-wie oft gescheitert bei überwachung, geschwindigkeit sonst (laby: 5min = 100%, pro minute 5% weg, gleich)
