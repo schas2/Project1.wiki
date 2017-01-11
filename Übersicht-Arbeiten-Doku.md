@@ -1,3 +1,5 @@
+`Termin: Sonntag, 18:00 oder so`
+
 # Einleitung
 <?>
 # Vision
