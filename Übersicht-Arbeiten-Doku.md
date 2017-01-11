@@ -18,6 +18,10 @@ Automaten, Verschiedene Figuren
 6. Nicht wie Java (andere Art zu Programmieren)
 7. Problem mit heruntergeladenen Meshes
 8. Teure, veraltete oder unzureichende 3D-Objekte im Store
+9. Umständliche Oberfläche (Unity-Id)
+10. Nav-mesh-agent (baking)
+11. Gegenstand in Wand
+
 Thematisch getrennt
 
 
