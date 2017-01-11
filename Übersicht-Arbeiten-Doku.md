@@ -4,7 +4,7 @@
 <>
 aus projektbeschrieb
 # Änderungen an der Vision
-<Sabine>
+<?Sabine>
 Entscheidung, Grund, **wann**, Lösung
 - Adventure Game = Schwerpunkt auf Story
 auf Entscheidung durch Dialog (gewählte Antworten) bewusst verzichtet, dafür Leistungs-gebundene Charakterentwicklung
