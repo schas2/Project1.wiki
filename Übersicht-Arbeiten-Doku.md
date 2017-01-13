@@ -3,7 +3,7 @@
 # Einleitung
 <?Sabine>
 # Vision
-<>
+<?Sabine>
 aus projektbeschrieb
 # Änderungen an der Vision
 <?Sabine>
