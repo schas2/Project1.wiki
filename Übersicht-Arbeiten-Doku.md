@@ -37,5 +37,7 @@ Verschiedene Figuren
 
 # Conclusion
 <?>
+Stellungname, projekt beschreiben
 
 # Anhang
+Link auf github
